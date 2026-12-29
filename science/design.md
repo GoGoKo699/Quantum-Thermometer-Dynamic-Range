@@ -17,7 +17,7 @@ For y > x, an estimate at or above y requires E ≥ U(y). For y < x use the oppo
 
 For negative displacements both the orientation and the integrand reverse sign. The scalar integral at displacement z is exp(z)−1−z. Integrating the two tail bounds against 2u du proves risk O(L/n) since n/L ≥ 1.
 
-For the sharp constant set δ=(L/n)^(1/4). At |estimate−x| ≤ δ, the derivative U′ along the segment is uniformly (1+o(1)) exp(x) I(x). Clipping implies the change in U is at most |E−U(x)|. Hence the contribution on this event is bounded by (1+o(1)) Varₓ(E)/(exp(2x)I(x)) = (1+o(1))/I(x). The complement costs o(L/n) by the same tail integral from δ, including δ² times the tail probability. Together with the lower bound this proves optimality.
+For the sharp constant set δ=(L/n)^(1/4). At |estimate−x| ≤ δ, the derivative U′ along the segment is uniformly (1+o(1)) exp(x) I(x). Clipping implies the change in U is at most |E−U(x)|. Hence the contribution on this event is bounded by (1+o(1)) Varₓ(E)/(exp(2x)I(x)²) = (1+o(1))/I(x). The complement costs o(L/n) by the same tail integral from δ, including δ² times the tail probability. Together with the lower bound this proves optimality.
 
 ## Widely spaced gaps
 
