@@ -1,0 +1,15 @@
+# How wide a range can a quantum thermometer cover?
+
+> For a log-temperature range of width 1 ≪ L ≪ n, n independent spins with geometrically spaced gaps attain the optimal worst-case mean squared log error L/(n ln 2) asymptotically.
+
+Start with [the physical question and operating limits](README.md). Use the following sources in order for the model, proof and scope.
+
+1. [A finite information budget](science/equilibrium.md)
+2. [Two obstructions to precise thermometry](science/proof.md)
+3. [Two geometric thermometers](science/design.md)
+
+- [Study the argument](learning/README.md) through the source bridge and 30 milestones.
+- [Check attribution](references/RELATED_WORK.md) for inherited techniques and the distinction from earlier work.
+- [Reproduce finite cases](verification/check.py) with the command in README.md. The check sums exact outcome probabilities on a six-spin grid and compares log-information at both boundaries of a dense padded grid with its information area. It is a finite diagnostic of the inverse and guard intervals.
+
+Reproduction instructions — verification/README.md
