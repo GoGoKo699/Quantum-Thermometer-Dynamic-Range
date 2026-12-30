@@ -13,3 +13,6 @@ Start with [the physical question and operating limits](README.md). Use the foll
 - [Reproduce finite cases](verification/check.py) with the command in README.md. The check sums exact outcome probabilities on a six-spin grid and compares log-information at both boundaries of a dense padded grid with its information area. It is a finite diagnostic of the inverse and guard intervals.
 
 Reproduction instructions — verification/README.md
+
+
+**[A cap on total energy width](science/width.md)** — In units of the hottest temperature, the spectral width must grow at least as fast as n/L to keep the dense-grid order of accuracy.

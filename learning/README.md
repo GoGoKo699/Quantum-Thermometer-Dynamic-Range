@@ -75,3 +75,6 @@ Local sensitivity explains the available budget. A global lower bound and two ac
 **M30 · Where does the crossover occur?** Combine both obstructions with the two covered regimes. [Two geometric thermometers](../science/design.md)
 
 [Overview](../README.md) · [Research sources](../references/RELATED_WORK.md) · [Finite checks](../verification/check.py)
+
+
+**Apply the final milestone.** Compare a bound on the largest gap with a bound on the sum of gaps. [Check the argument](../science/width.md).

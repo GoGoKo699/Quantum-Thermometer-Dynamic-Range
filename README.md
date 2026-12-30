@@ -12,6 +12,9 @@ For one equilibrium spin, shifting its gap just shifts a sensitivity curve of ar
 
 This counts spins, with no bound on the gap ratio, energy resolution or equilibration time. The measurement uses no adaptive redesign.
 
+
+**[A cap on total energy width](science/width.md)** — In units of the hottest temperature, the spectral width must grow at least as fast as n/L to keep the dense-grid order of accuracy.
+
 ## Read the argument
 
 1. [A finite information budget](science/equilibrium.md)
