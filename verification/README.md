@@ -7,3 +7,6 @@ python3 verification/check.py
 ~~~
 
 The [executable checks](check.py) test finite cases. The [proof](../science/proof.md) supplies the general argument. See the [overview](../README.md) for the physical scope.
+
+
+Run [the a cap on total energy width check](../verification/check_width.py) with `python3 -B verification/check_width.py` from the root. The example tests the formulas in [the derivation](../science/width.md).
