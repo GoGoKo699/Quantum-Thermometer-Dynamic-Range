@@ -18,3 +18,7 @@ The full area of f is ln 2 by the entropy change from the ground state to a unif
 ---
 
 [Overview](../README.md) · [Two obstructions to precise thermometry](proof.md) · [References](../references/RELATED_WORK.md)
+
+## What one temperature reading buys the next
+
+For two batches of n independent equilibrium spins with one feedback step, the minimax squared log error has order 1/n + L/n² + (L/n²)² on an interval of log width L ≥ 1. See the [derivation and assumptions](second-batch.md).

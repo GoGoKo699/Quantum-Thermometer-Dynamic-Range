@@ -78,3 +78,9 @@ Local sensitivity explains the available budget. A global lower bound and two ac
 
 
 **Apply the final milestone.** Compare a bound on the largest gap with a bound on the sum of gaps. [Check the argument](../science/width.md).
+
+## What one temperature reading buys the next
+
+Can feedback square the usable temperature range? Condition on the entire first transcript. Compare the peak mass of each second-stage likelihood with that of the first.
+
+[Starting result](../science/equilibrium.md) · [Solution](../science/second-batch.md) · [Finite example](../verification/check_second_batch.py)

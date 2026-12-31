@@ -16,3 +16,8 @@ Reproduction instructions — verification/README.md
 
 
 **[A cap on total energy width](science/width.md)** — In units of the hottest temperature, the spectral width must grow at least as fast as n/L to keep the dense-grid order of accuracy.
+
+## What one temperature reading buys the next
+
+- [Argument and assumptions](science/second-batch.md) — For two batches of n independent equilibrium spins with one feedback step, the minimax squared log error has order 1/n + L/n² + (L/n²)² on an interval of log width L ≥ 1.
+- [Finite example](verification/check_second_batch.py) — Finite adaptive calculation checks information accounting. It does not certify the optimal design or the n-asymptotics by itself. The pointwise 1/n argument uses independent spins.

@@ -33,6 +33,12 @@ python3 -B verification/check.py
 
 The check sums exact outcome probabilities on a six-spin grid and compares log-information at both boundaries of a dense padded grid with its information area. It is a finite diagnostic of the inverse and guard intervals.
 
+## What one temperature reading buys the next
+
+For two batches of n independent equilibrium spins with one feedback step, the minimax squared log error has order 1/n + L/n² + (L/n²)² on an interval of log width L ≥ 1.
+
+[Proof and scope](science/second-batch.md) · [Reproduce the calculation](verification/README.md#second-batch)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
